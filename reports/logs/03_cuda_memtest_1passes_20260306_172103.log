@@ -1,0 +1,31 @@
+[03/06/2026 17:21:03][Calypso][0]:Running cuda memtest, version 1.2.3
+[03/06/2026 17:21:03][Calypso][0]:NVRM version: NVIDIA UNIX Open Kernel Module for x86_64  590.48.01  Release Build  (dvs-builder@U22-I3-AE18-23-3)  Mon Dec  8 13:05:00 UTC 2025
+[03/06/2026 17:21:03][Calypso][0]:num_gpus=1
+[03/06/2026 17:21:03][Calypso][0]:Device name=NVIDIA GeForce RTX 5060 Ti, global memory size=16611409920, serial=0
+[03/06/2026 17:21:03][Calypso][0]:Attached to device 0 successfully.
+[03/06/2026 17:21:03][Calypso][0]:WARNING: driver reported at least 16343105536 bytes are free but largest possible allocation is 16336814080 bytes.
+[03/06/2026 17:21:03][Calypso][0]:Allocated 15580 MB
+[03/06/2026 17:21:03][Calypso][0]:Test0 [Walking 1 bit]
+[03/06/2026 17:21:09][Calypso][0]:Test0 finished in 5.5 seconds
+[03/06/2026 17:21:09][Calypso][0]:Test1 [Own address test]
+[03/06/2026 17:21:10][Calypso][0]:Test1 finished in 1.6 seconds
+[03/06/2026 17:21:10][Calypso][0]:Test2 [Moving inversions, ones&zeros]
+[03/06/2026 17:21:18][Calypso][0]:Test2 finished in 7.3 seconds
+[03/06/2026 17:21:18][Calypso][0]:Test3 [Moving inversions, 8 bit pat]
+[03/06/2026 17:21:25][Calypso][0]:Test3 finished in 7.3 seconds
+[03/06/2026 17:21:25][Calypso][0]:Test4 [Moving inversions, random pattern]
+[03/06/2026 17:21:28][Calypso][0]:Test4 finished in 3.6 seconds
+[03/06/2026 17:21:28][Calypso][0]:Test5 [Block move, 64 moves]
+[03/06/2026 17:21:30][Calypso][0]:Test5 finished in 2.0 seconds
+[03/06/2026 17:21:30][Calypso][0]:Test6 [Moving inversions, 32 bit pat]
+[03/06/2026 17:25:41][Calypso][0]:Test6 finished in 250.6 seconds
+[03/06/2026 17:25:41][Calypso][0]:Test7 [Random number sequence]
+[03/06/2026 17:25:47][Calypso][0]:Test7 finished in 5.4 seconds
+[03/06/2026 17:25:47][Calypso][0]:Test8 [Modulo 20, random pattern]
+[03/06/2026 17:25:47][Calypso][0]:test8[mod test]: p1=0x3547ee52, p2=0xcab811ad
+[03/06/2026 17:26:01][Calypso][0]:Test8 finished in 14.8 seconds
+[03/06/2026 17:26:01][Calypso][0]:Test10 [Memory stress test]
+[03/06/2026 17:26:01][Calypso][0]:Test10 with pattern=0x42cb81326628a6f6
+[03/06/2026 17:26:21][Calypso][0]:Test10 finished in 19.6 seconds
+main thread: Program exits
+Fin cuda_memtest — 2026-03-06T17:26:21+01:00

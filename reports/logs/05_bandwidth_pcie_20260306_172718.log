@@ -1,0 +1,10 @@
+=== Bande passante et PCIe — 2026-03-06T17:27:18+01:00 ===
+
+--- Configuration PCIe (nvidia-smi -q) ---
+Failed to parse --display/-d flags
+
+--- Bande passante (bandwidthTest) ---
+bandwidthTest introuvable. Installez CUDA samples (ex: cuda-samples-*-linux) ou exécutez depuis le répertoire CUDA Samples.
+Voir: https://github.com/NVIDIA/cuda-samples
+
+Log: /home/nghia-phan/PROJECTS_WITH_ALBERT/test_rtx5060/reports/logs/05_bandwidth_pcie_20260306_172718.log — Rapport: /home/nghia-phan/PROJECTS_WITH_ALBERT/test_rtx5060/reports/logs/05_bandwidth_pcie_20260306_172718.txt

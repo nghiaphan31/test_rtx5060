@@ -1,0 +1,103 @@
+=== Vérification environnement NVIDIA — 2026-03-06T17:06:32+01:00 ===
+
+--- nvidia-smi ---
+Fri Mar  6 17:06:32 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 590.48.01              Driver Version: 590.48.01      CUDA Version: 13.1     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 5060 Ti     On  |   00000000:2B:00.0  On |                  N/A |
+|  0%   35C    P8              7W /  180W |     104MiB /  16311MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A            2514      G   /usr/lib/xorg/Xorg                       67MiB |
+|    0   N/A  N/A            2703      G   /usr/bin/gnome-shell                      8MiB |
++-----------------------------------------------------------------------------------------+
+
+--- Versions (driver, CUDA) ---
+590.48.01, NVIDIA GeForce RTX 5060 Ti, 16311 MiB
+Kernel: 6.17.0-14-generic
+
+--- Puissance, température, performance ---
+Field "power.management_limit_constraint" is not a valid field to query.
+
+
+==============NVSMI LOG==============
+
+Timestamp                                              : Fri Mar  6 17:06:33 2026
+Driver Version                                         : 590.48.01
+CUDA Version                                           : 13.1
+
+Attached GPUs                                          : 1
+GPU 00000000:2B:00.0
+    Performance State                                  : P8
+    Clocks Event Reasons
+        Idle                                           : Not Active
+        Applications Clocks Setting                    : Not Active
+        SW Power Cap                                   : Not Active
+        HW Slowdown                                    : Not Active
+            HW Thermal Slowdown                        : Not Active
+            HW Power Brake Slowdown                    : Not Active
+        Sync Boost                                     : Not Active
+        SW Thermal Slowdown                            : Not Active
+        Display Clock Setting                          : Not Active
+    Clocks Event Reasons Counters
+        SW Power Capping                               : 453125 us
+        Sync Boost                                     : 0 us
+        SW Thermal Slowdown                            : 0 us
+        HW Thermal Slowdown                            : 0 us
+        HW Power Braking                               : 0 us
+    Sparse Operation Mode                              : N/A
+    Temperature
+        GPU Current Temp                               : 35 C
+        GPU T.Limit Temp                               : 52 C
+        GPU Shutdown T.Limit Temp                      : N/A
+        GPU Slowdown T.Limit Temp                      : N/A
+        GPU Max Operating T.Limit Temp                 : 0 C
+        GPU Target Temperature                         : N/A
+        Memory Current Temp                            : N/A
+        Memory Max Operating T.Limit Temp              : N/A
+    GPU Power Readings
+        Average Power Draw                             : 7.89 W
+        Instantaneous Power Draw                       : 7.96 W
+        Current Power Limit                            : 180.00 W
+        Requested Power Limit                          : 180.00 W
+        Default Power Limit                            : 180.00 W
+        Min Power Limit                                : 150.00 W
+        Max Power Limit                                : 198.00 W
+    Power Samples
+        Duration                                       : 6.42 sec
+        Number of Samples                              : 119
+        Max                                            : 8.50 W
+        Min                                            : 6.88 W
+        Avg                                            : 7.25 W
+    GPU Memory Power Readings 
+        Average Power Draw                             : N/A
+        Instantaneous Power Draw                       : N/A
+    Module Power Readings
+        Average Power Draw                             : N/A
+        Instantaneous Power Draw                       : N/A
+        Current Power Limit                            : N/A
+        Requested Power Limit                          : N/A
+        Default Power Limit                            : N/A
+        Min Power Limit                                : N/A
+        Max Power Limit                                : N/A
+    EDPp Multiplier                                    : N/A
+
+
+--- Persistence mode ---
+Persistence mode is already Enabled for GPU 00000000:2B:00.0.
+All done.
+Persistence mode activé (utile pour tests longs).
+
+Log: /home/nghia-phan/PROJECTS_WITH_ALBERT/test_rtx5060/reports/logs/01_nvidia_env_20260306_170632.log
+Rapport: /home/nghia-phan/PROJECTS_WITH_ALBERT/test_rtx5060/reports/logs/01_nvidia_env_20260306_170632.txt

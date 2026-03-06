@@ -1,0 +1,13 @@
+=== Tests optionnels (précision + multi-jours) — 2026-03-06T17:38:09+01:00 ===
+
+--- Rappel tests multi-jours ---
+Pour une validation maximale, alternez manuellement sur 24–48 h :
+  - gpu-burn (2–4 h) : ./scripts/02_run_gpu_burn.sh 14400
+  - cuda_memtest (plusieurs passes)
+  - charge LLM : ./scripts/06_llm_stress.sh 120
+Surveillez l’absence de dégradation (températures, erreurs mémoire).
+
+--- Test précision FP16/BF16 (PyTorch) ---
+PyTorch non installé. Optionnel: pip install torch
+
+Log: /home/nghia-phan/PROJECTS_WITH_ALBERT/test_rtx5060/reports/logs/07_optional_advanced_20260306_173809.log

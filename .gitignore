@@ -1,0 +1,21 @@
+# Logs volumineux (optionnel : décommenter si vous ne voulez pas les versionner)
+# reports/logs/*.log
+# reports/logs/*.txt
+
+# Fichiers temporaires
+*.tmp
+*.swp
+*~
+
+# Python
+__pycache__/
+.venv/
+venv/
+*.pyc
+
+# cuda-samples : clone volumineux, on utilise nvbandwidth pour la bande passante
+cuda-samples/
+
+# Sous-dépôts clonés manuellement (voir DEPENDENCIES.md)
+cuda_memtest/
+nvbandwidth/
